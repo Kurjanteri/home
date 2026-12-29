@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Ohto - Mikko Nurminen</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Ohto is a roguelike on a tiny planet, made in Unity by Mikko Nurminen.">
+	<link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+	<div id="PageWrapper">
+		<div id="HeaderWrapper">
+			<!-- VAIHDA: logo -->
+			<img id="Logo" src="IMG/logo.png" alt="Ohto">
+			<p>A roguelike on a tiny planet. Beware...</p>
+			<!-- VAIHDA: itch.io-linkki -->
+			<a class="play" href="https://ITCH-LINK">Play on itch.io</a>
+		</div>
+
+		<div id="ContentWrapper">
+
+			<div id="Sidebar">
+				<div id="DevTeam">
+					<h1>Creator:</h1>
+					<p>Mikko Nurminen</p>
+					<h1><a class="takaisin" href="../">Homepage / Go back</a></h1>
+				</div>
+
+				<h3>Platform</h3>
+				<p>PC (Windows)</p>
+
+				<h3>Role</h3>
+				<p>Solo project</p>
+
+				<h3>Engine and tools</h3>
+				<p>Unity 6, URP, C#, HLSL, Shader Graph, 3ds Max, Blender, Krita, Reaper</p>
+
+				<h3>Other sources</h3>
+				<p>Pixabay, Game-icons.net, Metaflop (font)</p>
+			</div>
+
+			<div id="Article">
+				<h2>About the game</h2>
+				<p>
+					You are Ohto, a mix of a crocodile and a bear, and you have somehow ended up on a tiny planet infested with slimes.
+					They fall from the sky and attack on sight. Wake the magical stones, choose one of three gifts and survive.
+					The slimes keep coming in greater numbers the longer you last.
+				</p>
+				<p>Ohto is an old Finnish name for a bear.</p>
+
+				<h2>What I built</h2>
+
+				<div class="feature">
+					<img src="IMG/character.png" alt="Ohto holding the gun">
+					<h3>The character</h3>
+					<p>
+						I modelled and rigged the character in 3ds Max. The legs, the tail and the hands are animated in code with inverse kinematics,
+						so the feet follow the ground and the hands reach for objects.
+					</p>
+				</div>
+
+				<div class="feature">
+					<img src="IMG/planet.png" alt="The planet with its craters and water">
+					<h3>A planet you can walk around</h3>
+					<p>
+						The planet is generated with craters and has its own gravity, so characters can walk all the way around it.
+						The water in the craters reflects its surroundings.
+					</p>
+				</div>
+
+				<div class="feature">
+					<img src="IMG/forest.png" alt="Generated trees in one of the biomes">
+					<h3>Procedural forests</h3>
+					<p>
+						The trees and bushes are generated with L-systems and modelled after Finnish species, such as pine, spruce, birch and rowan.
+						They form four biomes: spruce forest, pine heath, birch grove and wet shore. The plants sway in the wind.
+					</p>
+				</div>
+
+				<div class="feature">
+					<img src="IMG/grass.png" alt="Water in a crater, surrounded by grass">
+					<h3>An environment that reacts</h3>
+					<p>
+						Water, grass and plants react to whatever moves through them, whether it is the player or a slime.
+						The water ripples and splashes, the grass parts, and the branches bend out of the way and swing back.
+						The grass also fades around the player to keep the character visible. It started as an experiment in <a href="../ProcGen/">PCG Playground</a>.
+					</p>
+				</div>
+
+				<div class="feature">
+					<img src="IMG/pathfinding.png" alt="The navigation grid and a path around a crater">
+					<h3>Pathfinding on a sphere</h3>
+					<p>
+						The enemies find their way around craters, water and trees with A*, which I also used in my thesis on a flat grid.
+						Here the grid is wrapped around the planet as a cube sphere, and the searches run on a worker thread with Unity's Job System and Burst.
+					</p>
+				</div>
+
+
+				<h2>Background</h2>
+				<p>
+					The project began in 2025 as a security camera prototype and then became a playground for procedural generation.
+					You can read about that early work on the <a href="../ProcGen/">PCG Playground</a> page.
+				</p>
+				<p>I used AI as an aid in programming, shaders and debugging.</p>
+			</div>
+
+			<!-- Video on sivulla vain kerran. Mobiilissa CSS (order) siirtää sen ensimmäiseksi. -->
+			<div id="SideBarRight">
+				<h3>Gameplay video</h3>
+				<iframe class="embed" src="https://www.youtube.com/embed/_DyLO_ZECAs" title="Ohto gameplay preview" allowfullscreen></iframe>
+			</div>
+
+		</div>
+	</div>
+</body>
+</html>

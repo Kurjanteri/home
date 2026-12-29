@@ -1,340 +1,357 @@
 <!DOCTYPE html>
-<html lang="fi"> 
-	<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Portfolio MN</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- määrittää sivun leveyden hyödyntämään viewportin leveyttä -->
-        <link rel="stylesheet" href="portfolio/CSS/styles.css"> <!-- Linkataan CSS tiedostoon -->
-	
-    </head>
-    <body>
-		<canvas id="voronoi-bg"></canvas>
+<html lang="fi">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>Portfolio MN</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- määrittää sivun leveyden hyödyntämään viewportin leveyttä -->
+	<link rel="stylesheet" href="portfolio/CSS/styles.css"> <!-- Linkataan CSS tiedostoon -->
 
-        <div id = "PageWrapper"> <!-- Kaikki elementit tulee PageWrapperin sisälle -->
-			<div id="ContentWrapper">
-				<!-- Mahdollisia flex box säätöjä varten -->
+</head>
+<body>
+	<canvas id="voronoi-bg"></canvas>
 
-				<div id="Header" title="banner_image">
-					<!-- Tänne nimi ja ehkä banner kuva -->
-					<h1> Mikko Nurminen </h1>
-					<p> Game developer, amateur IT support, videogame enjoyer and music collector </p>
-				</div>
+	<div id="PageWrapper">
+		<!-- Kaikki elementit tulee PageWrapperin sisälle -->
+		<div id="ContentWrapper">
+			<!-- Mahdollisia flex box säätöjä varten -->
 
-				<!-- FA ikoni kirjasto -->
-				<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+			<div id="Header" title="banner_image">
+				<!-- Tänne nimi ja ehkä banner kuva -->
+				<h1> Mikko Nurminen </h1>
+				<p> Game developer, amateur IT support, videogame enjoyer and music collector </p>
+			</div>
 
-				<!-- Google ikoni kirjasto -->
-				<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+			<!-- FA ikoni kirjasto -->
+			<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-				<div id="ContactLinks">
-					<a href="https://www.linkedin.com/in/mikko-nurminen-57266b253/" class="fa fa-linkedin" title="LinkedIn" alt="LinkedIn"></a>
-					<a href="mailto:bumdle12345@gmail.com" class="material-icons material-icons-email" title="email" alt="email">mail</a>
-				</div>
+			<!-- Google ikoni kirjasto -->
+			<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-				<ul>
-					<!-- navigaatio palkki -->
+			<div id="ContactLinks">
+				<a href="https://www.linkedin.com/in/mikko-nurminen-57266b253/" class="fa fa-linkedin" title="LinkedIn" alt="LinkedIn"></a>
+				<a href="mailto:bumdle12345@gmail.com" class="material-icons material-icons-email" title="email" alt="email">mail</a>
+			</div>
 
-					<li> <a href="/home/portfolio/PDF/CV.html" title="Resume_Page" alt="Resume_Page"> Resume Page</a> </li>
+			<ul>
+				<!-- navigaatio palkki -->
 
-					<!-- Dropdown valikko -->
-					<li class="dropdown">
-						<a class="projects"> Menu </a>
-						<div class="dropdown-content">
-							<a href="/home/ProcGen/" title="Unnamed ProcGen project" alt="ProcGen"> ProcGen </a>
-							<a href="/home/Lukko/" title="Lukko" alt="Lukko">Lukko</a>
-							<a href="/home/Hotelli/" title="Hotelli" alt="Hotelli">Hotelli</a>
-							<a href="/home/Sekalaiset/" title="Sekalaiset" alt="Sekalaiset">Level/sound design project, maze, flail testing</a>
-							<a href="/home/tehtava6/" title="LowPolyProject" alt="LowPolyProject">Low Poly rocks and trees</a>
-							<a href="/home/2D/" title="Ros Viridis" alt="2D-Tasohyppely">Ros Viridis</a>
+				<li> <a href="/home/portfolio/PDF/CV.html" title="Resume_Page" alt="Resume_Page"> Resume Page</a> </li>
 
-						</div>
-					</li>
-				</ul>
+				<!-- Dropdown valikko -->
+				<li class="dropdown">
+					<a class="projects"> Menu </a>
+					<div class="dropdown-content">
+						<a href="/home/Ohto/" title="Ohto" alt="Ohto">Ohto</a>
+						<a href="/home/ProcGen/" title="PCG Playground" alt="ProcGen"> ProcGen </a>
+						<a href="/home/Lukko/" title="Lukko" alt="Lukko">Lukko</a>
+						<a href="/home/Hotelli/" title="Hotelli" alt="Hotelli">Hotelli</a>
+						<a href="/home/Sekalaiset/" title="Sekalaiset" alt="Sekalaiset">Level/sound design project, maze, flail testing</a>
+						<a href="/home/tehtava6/" title="LowPolyProject" alt="LowPolyProject">Low Poly rocks and trees</a>
+						<a href="/home/2D/" title="Ros Viridis" alt="2D-Tasohyppely">Ros Viridis</a>
 
-				<!-- Mobiilisivun valikot  -->
-				<div id="Mobile">
-
-					<div class="dropdown">
-
-						<div class="dropdown-content" id="myDropDown">
-							<a href="/home/ProcGen/" title="Unnamed ProcGen project" alt="ProcGen"> ProcGen </a>
-							<a href="/home/Lukko/" title="Lukko" alt="Lukko">Lukko</a>
-							<a href="/home/Hotelli/" title="Hotelli" alt="Hotelli">Hotelli</a>
-							<a href="/home/Sekalaiset/" title="Sekalaiset" alt="Sekalaiset">Level/sound design project, maze, flail testing</a>
-							<a href="/home/tehtava6/" title="LowPolyProject" alt="LowPolyProject">Low Poly rocks and trees</a>
-							<a href="/home/2D/" title="Ros Viridis" alt="2D-Tasohyppely">Ros Viridis</a>
-							<a href="/home/portfolio/PDF/CV.html" title="Resume_Page" alt="Resume_Page"> Resume Page</a>
-
-						</div>
-						<!-- Saadaan nappi alimmaiseksi. -->
-						<a class="dropbtn" id="myButton" onclick="myFunction2()">☰</> </a>
 					</div>
-				</div>
+				</li>
+			</ul>
 
+			<!-- Mobiilisivun valikot  -->
+			<div id="Mobile">
 
+				<div class="dropdown">
 
-				<!-- Javascriptiä tekstipainikkeille. paina nappia niin elementti tulee näkyviin. -->
-				<script>
-					function myFunction2() {
-						var x = document.getElementById("myDropDown");
-						var y = document.getElementById("myButton");
+					<div class="dropdown-content" id="myDropDown">
+						<a href="/home/Ohto/" title="Ohto" alt="Ohto">Ohto</a>
+						<a href="/home/ProcGen/" title="PCG Playground" alt="ProcGen"> ProcGen </a>
+						<a href="/home/Lukko/" title="Lukko" alt="Lukko">Lukko</a>
+						<a href="/home/Hotelli/" title="Hotelli" alt="Hotelli">Hotelli</a>
+						<a href="/home/Sekalaiset/" title="Sekalaiset" alt="Sekalaiset">Level/sound design project, maze, flail testing</a>
+						<a href="/home/tehtava6/" title="LowPolyProject" alt="LowPolyProject">Low Poly rocks and trees</a>
+						<a href="/home/2D/" title="Ros Viridis" alt="2D-Tasohyppely">Ros Viridis</a>
+						<a href="/home/portfolio/PDF/CV.html" title="Resume_Page" alt="Resume_Page"> Resume Page</a>
 
-						if (x.style.display === "block") {
-							x.style.display = "none";
-							y.style.backgroundColor = "";
-
-						} else {
-							x.style.display = "block";
-							y.style.backgroundColor = "#42AB71";
-						}
-					}
-
-
-				</script>
-
-				<div id="middle">
-
-					<!-- Showcase of Projects VIDEO -->
-					<p class="bolds" id="showcase"> Showcase of projects </p>
-					<!-- Video embed. Erillinen class elementti "video" jolla määritetään videon kokoa.  -->
-					<iframe class="video" src="https://www.youtube.com/embed/d5SW9z42jB4" frameborder="0" allowfullscreen> </iframe> <!-- videolaatikko -->
-					
-					<!-- PROJECTS -->
-					<p class="bolds"> PROJECTS </p>
-
-					<div class="project-card">
-						<h3> Unnamed ProcGen project</h3>
-						<a href="/home/ProcGen/" class="project-link" title="ProcGen">
-							<img src="ProcGen/IMG/croco.png" alt="ProcGen" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/ProcGen/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> Roguelike with emphasis on procedurally generated elements.</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, 3ds Max, Blender, Krita, Reaper</p>
-						</div>
 					</div>
-
-					<div class="project-card">
-						<h3>Lukko</h3>
-						<a href="/home/Lukko/" class="project-link" title="Lukko">
-							<img src="Lukko/IMG/Lukko.png" alt="Lukko" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/Lukko/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> Lockpicking game with extra steps.</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, 3ds Max, Reaper</p>
-						</div>
-					</div>
-
-					<div class="project-card">
-						<h3>Hotelli</h3>
-						<a href="/home/Hotelli/" class="project-link" title="Hotelli">
-							<img src="Hotelli/IMG/HotelliKerros.png" alt="Hotelli" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/Hotelli/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> First person game where you deliver towels to customers as fast as possible while keeping the towels clean.</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, 3ds Max, jsfxr</p>
-						</div>
-					</div>
-
-					<div class="project-card">
-						<h3>Level/sound design project, maze, flail testing</h3>
-						<a href="/home/Sekalaiset/" class="project-link" title="Sekalaiset">
-							<img src="Sekalaiset/IMG/Pool.png" alt="Pool" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/Sekalaiset/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> Level and sound design project, maze generation and a flail test</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, 3ds Max, Reaper</p>
-						</div>
-					</div>
-
-					<div class="project-card">
-						<h3>Low Poly rocks and trees</h3>
-						<a href="/home/tehtava6/" class="project-link" title="tehtava6">
-							<img src="tehtava6/IMG/kuva1.png" alt="tehtava6" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/tehtava6/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> Course project. Low poly enviroment with rocks and trees</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, 3ds Max</p>
-						</div>
-					</div>
-
-					<div class="project-card">
-						<h3>Ros Viridis</h3>
-						<a href="/home/2D/" class="project-link" title="Ros Viridis">
-							<img src="2D/IMG/character.png" alt="Ros Viridis" class="project-thumb">
-						</a>
-						<div class="project-meta">
-							<p><strong>Link:</strong> <a href="/home/2D/">Project page link</a></p>
-							<p><strong>Role:</strong> Solo project</p>
-							<p><strong>Summary:</strong> My very first project. 2D platformer</p>
-							<p><strong>Platforms:</strong> PC</p>
-							<p><strong>Engine and tools:</strong> Unity, Krita, jsfxr</p>
-						</div>
-					</div>
-
-
-
-					<!-- JOTAIN PROJEKTI KUVIA-->
-					<p class="bolds"> OTHER </p>
-
-					<p> Binary space partitioning level, Resources, Enemies and path found by A-star/A* </p>
-					<img class="other_image" src="portfolio/IMG/PathFind.png" title="Path_Find" alt="Path_Find_img">
-
-					<p> 3D-modeled worm humanoid character surrounded by plants, trees and procedural grass </p>
-					<img class="other_image" src="portfolio/IMG/worm.png" title="worm" alt="worm_img">
-
-					<p> Raccoon villain character drawn in Krita </p>
-					<img class="other_image" src="portfolio/IMG/Raccoon.png" title="Raccoon" alt="Raccoon_img">
-
-					<p> Salamander humanoid gif </p>
-					<img class="other_image" src="portfolio/IMG/Salamander.gif" title="salamander_gif" alt="salamander_gif">
-
-				</div>
-
-				<!-- Teksti linkit -->
-				<div id="BottomLinks">	
-					<br>
-						<a href="https://www.linkedin.com/in/mikko-nurminen-57266b253/" class="fa fa-linkedin" title="LinkedIn" alt="LinkedIn"></a>
-						<a href="mailto:bumdle12345@gmail.com" class="material-icons material-icons-email" title="email" alt="email">mail</a>									
+					<!-- Saadaan nappi alimmaiseksi. -->
+					<a class="dropbtn" id="myButton" onclick="myFunction2()">☰</> </a>
 				</div>
 			</div>
+
+
+
+			<!-- Javascriptiä tekstipainikkeille. paina nappia niin elementti tulee näkyviin. -->
+			<script>
+				function myFunction2() {
+					var x = document.getElementById("myDropDown");
+					var y = document.getElementById("myButton");
+
+					if (x.style.display === "block") {
+						x.style.display = "none";
+						y.style.backgroundColor = "";
+
+					} else {
+						x.style.display = "block";
+						y.style.backgroundColor = "#42AB71";
+					}
+				}
+
+
+			</script>
+
+			<div id="middle">
+
+				<!-- Showcase of Projects VIDEO -->
+				<p class="bolds" id="showcase"> Showcase of projects </p>
+				<!-- Video embed. Erillinen class elementti "video" jolla määritetään videon kokoa.  -->
+				<iframe class="video" src="https://www.youtube.com/embed/d5SW9z42jB4" frameborder="0" allowfullscreen> </iframe> <!-- videolaatikko -->
+				<!-- PROJECTS -->
+				<p class="bolds"> PROJECTS </p>
+
+				<div class="project-card">
+					<h3>Ohto</h3>
+					<a href="/home/Ohto/" class="project-link" title="Ohto">
+						<img src="Ohto/IMG/cover.png" alt="Ohto" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/Ohto/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> A roguelike on a tiny planet, where slimes fall from the sky.</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max, Krita, Reaper</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3> PCG Playground</h3>
+					<a href="/home/ProcGen/" class="project-link" title="ProcGen">
+						<img src="ProcGen/IMG/grass.png" alt="ProcGen" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/ProcGen/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> A playground for creating procedurally generated elements.</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max, Blender, Krita, Reaper</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3>Lukko</h3>
+					<a href="/home/Lukko/" class="project-link" title="Lukko">
+						<img src="Lukko/IMG/Lukko.png" alt="Lukko" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/Lukko/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> Lockpicking game with extra steps.</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max, Reaper</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3>Hotelli</h3>
+					<a href="/home/Hotelli/" class="project-link" title="Hotelli">
+						<img src="Hotelli/IMG/HotelliKerros.png" alt="Hotelli" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/Hotelli/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> First person game where you deliver towels to customers as fast as possible while keeping the towels clean.</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max, jsfxr</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3>Level/sound design project, maze, flail testing</h3>
+					<a href="/home/Sekalaiset/" class="project-link" title="Sekalaiset">
+						<img src="Sekalaiset/IMG/Pool.png" alt="Pool" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/Sekalaiset/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> Level and sound design project, maze generation and a flail test</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max, Reaper</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3>Low Poly rocks and trees</h3>
+					<a href="/home/tehtava6/" class="project-link" title="tehtava6">
+						<img src="tehtava6/IMG/kuva1.png" alt="tehtava6" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/tehtava6/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> Course project. Low poly enviroment with rocks and trees</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, 3ds Max</p>
+					</div>
+				</div>
+
+				<div class="project-card">
+					<h3>Ros Viridis</h3>
+					<a href="/home/2D/" class="project-link" title="Ros Viridis">
+						<img src="2D/IMG/character.png" alt="Ros Viridis" class="project-thumb">
+					</a>
+					<div class="project-meta">
+						<p><strong>Link:</strong> <a href="/home/2D/">Project page link</a></p>
+						<p><strong>Role:</strong> Solo project</p>
+						<p><strong>Summary:</strong> My very first project. 2D platformer</p>
+						<p><strong>Platforms:</strong> PC</p>
+						<p><strong>Engine and tools:</strong> Unity, Krita, jsfxr</p>
+					</div>
+				</div>
+
+
+
+				<!-- JOTAIN PROJEKTI KUVIA-->
+				<p class="bolds"> OTHER </p>
+
+				<p> Binary space partitioning level, Resources, Enemies and path found by A-star/A* </p>
+				<img class="other_image" src="portfolio/IMG/PathFind.png" title="Path_Find" alt="Path_Find_img">
+
+				<p> 3D-modeled worm humanoid character surrounded by plants, trees and procedural grass </p>
+				<img class="other_image" src="portfolio/IMG/worm.png" title="worm" alt="worm_img">
+
+				<p> Raccoon villain character drawn in Krita </p>
+				<img class="other_image" src="portfolio/IMG/Raccoon.png" title="Raccoon" alt="Raccoon_img">
+
+				<p> Salamander humanoid gif </p>
+				<img class="other_image" src="portfolio/IMG/Salamander.gif" title="salamander_gif" alt="salamander_gif">
+
+			</div>
+
+			<!-- Teksti linkit -->
+			<div id="BottomLinks">
+				<br>
+				<a href="https://www.linkedin.com/in/mikko-nurminen-57266b253/" class="fa fa-linkedin" title="LinkedIn" alt="LinkedIn"></a>
+				<a href="mailto:bumdle12345@gmail.com" class="material-icons material-icons-email" title="email" alt="email">mail</a>
+			</div>
 		</div>
+	</div>
 
-		<script>
-			const canvas = document.getElementById("voronoi-bg");
-			const gl = canvas.getContext("webgl");
+	<script>
+		const canvas = document.getElementById("voronoi-bg");
+		const gl = canvas.getContext("webgl");
 
-			function resize() {
-				if (!gl) return;
-				canvas.width = window.innerWidth;
-				canvas.height = window.innerHeight;
-				gl.viewport(0, 0, canvas.width, canvas.height);
-			}
-			window.addEventListener("resize", resize);
-			resize();
+		function resize() {
+			if (!gl) return;
+			canvas.width = window.innerWidth;
+			canvas.height = window.innerHeight;
+			gl.viewport(0, 0, canvas.width, canvas.height);
+		}
+		window.addEventListener("resize", resize);
+		resize();
 
-			const vsSource = `
-				attribute vec2 position;
-				void main() {
-					gl_Position = vec4(position, 0.0, 1.0);
-				}
-			`;
+		const vsSource = `
+					attribute vec2 position;
+					void main() {
+						gl_Position = vec4(position, 0.0, 1.0);
+					}
+				`;
 
-			const fsSource = `
-				#ifdef GL_FRAGMENT_PRECISION_HIGH
-					precision highp float;
-				#else
-					precision mediump float;
-				#endif
+		const fsSource = `
+					#ifdef GL_FRAGMENT_PRECISION_HIGH
+						precision highp float;
+					#else
+						precision mediump float;
+					#endif
 
-				uniform vec2 u_resolution;
-				uniform float u_time;
+					uniform vec2 u_resolution;
+					uniform float u_time;
 
-				vec2 hash2(vec2 p) {
-					vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
-					p3 += dot(p3, p3.yxz + 33.33);
-					return fract((p3.xx + p3.yz) * p3.zy);
-				}
-
-				// Kevyt pikselikohtainen dither 8-bittisen SDR-liukuvärin tasoittamiseen
-				float dither(vec2 coord) {
-					vec2 p = fract(coord * vec2(443.897, 441.423));
-					p += dot(p, p.yx + 19.19);
-					return fract((p.x + p.y) * p.x) - 0.5;
-				}
-
-				void main() {
-					vec2 uv = gl_FragCoord.xy / u_resolution.xy;
-					uv.x *= u_resolution.x / u_resolution.y;
-					uv *= 3.0; // Solujen koko / tiheys
-
-					vec2 n = floor(uv);
-					vec2 f = fract(uv);
-
-					float minDist = 8.0;
-
-					for (int j = -1; j <= 1; j++) {
-						for (int i = -1; i <= 1; i++) {
-							vec2 neighbor = vec2(float(i), float(j));
-							vec2 point = hash2(n + neighbor);
-							point = 0.5 + 0.5 * sin(u_time * 0.6 + 6.2831 * point);
-							vec2 diff = neighbor + point - f;
-							minDist = min(minDist, length(diff));
-						}
-
-						// Väritys: tumma tausta ja vihertävä hehku (sopii #42AB71-teemaan)
-						float t = clamp(0.35 + minDist * 0.55, 0.0, 1.0);
-						vec3 color = mix(vec3(0.03, 0.08, 0.06), vec3(0.26, 0.67, 0.44), t);
-						gl_FragColor = vec4(color * 0.35, 1.0);
+					vec2 hash2(vec2 p) {
+						vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
+						p3 += dot(p3, p3.yxz + 33.33);
+						return fract((p3.xx + p3.yz) * p3.zy);
 					}
 
-					// Sub-graafi: Voronoi -> Power (Contrast) -> Multiply (Intensity) -> Clamp (0..1)
-					float contrast = 3.0;
-					float intensity = 0.55;
+					// Kevyt pikselikohtainen dither 8-bittisen SDR-liukuvärin tasoittamiseen
+					float dither(vec2 coord) {
+						vec2 p = fract(coord * vec2(443.897, 441.423));
+						p += dot(p, p.yx + 19.19);
+						return fract((p.x + p.y) * p.x) - 0.5;
+					}
 
-					float baseCell = clamp(minDist, 0.0, 1.0);
-					float powered = pow(max(baseCell, 0.0001), contrast);
-					float mask = clamp(powered * intensity, 0.0, 1.0);
+					void main() {
+						vec2 uv = gl_FragCoord.xy / u_resolution.xy;
+						uv.x *= u_resolution.x / u_resolution.y;
+						uv *= 3.0; // Solujen koko / tiheys
 
-					vec3 darkBg = vec3(0.02, 0.05, 0.04);
-					vec3 accent = vec3(0.26, 0.67, 0.44);
-					vec3 color = mix(darkBg, accent, mask);
+						vec2 n = floor(uv);
+						vec2 f = fract(uv);
 
-					// Lisätään pieni dither (~1/255 tasolla) ennen lopullista väriä
-					color += dither(gl_FragCoord.xy) / 255.0;
-					color = clamp(color, 0.0, 1.0);
+						float minDist = 8.0;
 
-					gl_FragColor = vec4(color, 1.0);
-				}
-			`;
+						for (int j = -1; j <= 1; j++) {
+							for (int i = -1; i <= 1; i++) {
+								vec2 neighbor = vec2(float(i), float(j));
+								vec2 point = hash2(n + neighbor);
+								point = 0.5 + 0.5 * sin(u_time * 0.6 + 6.2831 * point);
+								vec2 diff = neighbor + point - f;
+								minDist = min(minDist, length(diff));
+							}
 
-			function createShader(type, source) {
-				const shader = gl.createShader(type);
-				gl.shaderSource(shader, source);
-				gl.compileShader(shader);
-				return shader;
-			}
+							// Väritys: tumma tausta ja vihertävä hehku (sopii #42AB71-teemaan)
+							float t = clamp(0.35 + minDist * 0.55, 0.0, 1.0);
+							vec3 color = mix(vec3(0.03, 0.08, 0.06), vec3(0.26, 0.67, 0.44), t);
+							gl_FragColor = vec4(color * 0.35, 1.0);
+						}
 
-			if (gl) {
-				const program = gl.createProgram();
-				gl.attachShader(program, createShader(gl.VERTEX_SHADER, vsSource));
-				gl.attachShader(program, createShader(gl.FRAGMENT_SHADER, fsSource));
-				gl.linkProgram(program);
-				gl.useProgram(program);
+						// Sub-graafi: Voronoi -> Power (Contrast) -> Multiply (Intensity) -> Clamp (0..1)
+						float contrast = 3.0;
+						float intensity = 0.55;
 
-				const buffer = gl.createBuffer();
-				gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-				gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+						float baseCell = clamp(minDist, 0.0, 1.0);
+						float powered = pow(max(baseCell, 0.0001), contrast);
+						float mask = clamp(powered * intensity, 0.0, 1.0);
 
-				const posLoc = gl.getAttribLocation(program, "position");
-				gl.enableVertexAttribArray(posLoc);
-				gl.vertexAttribPointer(posLoc, 2, gl.FLOAT, false, 0, 0);
+						vec3 darkBg = vec3(0.02, 0.05, 0.04);
+						vec3 accent = vec3(0.26, 0.67, 0.44);
+						vec3 color = mix(darkBg, accent, mask);
 
-				const resLoc = gl.getUniformLocation(program, "u_resolution");
-				const timeLoc = gl.getUniformLocation(program, "u_time");
+						// Lisätään pieni dither (~1/255 tasolla) ennen lopullista väriä
+						color += dither(gl_FragCoord.xy) / 255.0;
+						color = clamp(color, 0.0, 1.0);
 
-				function render(time) {
-					gl.uniform2f(resLoc, canvas.width, canvas.height);
-					gl.uniform1f(timeLoc, time * 0.001);
-					gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-					requestAnimationFrame(render);
-				}
+						gl_FragColor = vec4(color, 1.0);
+					}
+				`;
+
+		function createShader(type, source) {
+			const shader = gl.createShader(type);
+			gl.shaderSource(shader, source);
+			gl.compileShader(shader);
+			return shader;
+		}
+
+		if (gl) {
+			const program = gl.createProgram();
+			gl.attachShader(program, createShader(gl.VERTEX_SHADER, vsSource));
+			gl.attachShader(program, createShader(gl.FRAGMENT_SHADER, fsSource));
+			gl.linkProgram(program);
+			gl.useProgram(program);
+
+			const buffer = gl.createBuffer();
+			gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+			gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+			const posLoc = gl.getAttribLocation(program, "position");
+			gl.enableVertexAttribArray(posLoc);
+			gl.vertexAttribPointer(posLoc, 2, gl.FLOAT, false, 0, 0);
+
+			const resLoc = gl.getUniformLocation(program, "u_resolution");
+			const timeLoc = gl.getUniformLocation(program, "u_time");
+
+			function render(time) {
+				gl.uniform2f(resLoc, canvas.width, canvas.height);
+				gl.uniform1f(timeLoc, time * 0.001);
+				gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 				requestAnimationFrame(render);
 			}
-		</script>
-		
-	</body>
+			requestAnimationFrame(render);
+		}
+	</script>
+
+</body>
 </html>

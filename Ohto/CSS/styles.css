@@ -1,0 +1,127 @@
+html, body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-color: #120B26;
+	color: white;
+}
+
+#PageWrapper {
+	width: 100%;
+}
+
+/* Logo, lyhyt kuvaus ja itch.io-nappi */
+#HeaderWrapper {
+	padding: 40px 20px;
+	text-align: center;
+	background-color: #120B26; /* pelin taivaan väri */
+}
+
+#Logo {
+	width: 420px;
+	max-width: 80%;
+	height: auto;
+}
+
+#HeaderWrapper p {
+	font-size: 20px;
+}
+
+.play {
+	display: inline-block;
+	margin-top: 10px;
+	padding: 14px 28px;
+	border-radius: 6px;
+	background-color: #42AB71;
+	color: black;
+	font-size: 20px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+	.play:hover {
+		background-color: white;
+	}
+
+#ContentWrapper {
+	display: flex;
+	align-items: flex-start;
+	gap: 30px;
+	max-width: 1500px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+#Sidebar {
+	flex: 0 0 240px;
+}
+
+#SideBarRight {
+	flex: 0 0 380px;
+}
+
+#Article {
+	flex: 1;
+	min-width: 0;
+	line-height: 1.5;
+}
+
+	#Article a {
+		color: #42AB71;
+	}
+
+/* Tekijä laatikko */
+#DevTeam {
+	padding: 20px;
+	margin-bottom: 20px;
+	background-color: white;
+	color: black;
+}
+
+.takaisin {
+	color: #42AB71;
+	text-shadow: 2px 2px black;
+}
+
+.embed {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
+
+/* Yksi ominaisuus: kuva, otsikko ja teksti */
+.feature {
+	margin-bottom: 40px;
+}
+
+	.feature img {
+		display: block;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		object-fit: cover;
+		border-radius: 6px;
+	}
+
+@media screen and (max-width: 1100px) { /* Mobiili ja tabletti: kaikki allekkain. Ensin tekijä, sitten video, muut tiedot ja teksti */
+	#ContentWrapper {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+	}
+
+	#Sidebar {
+		display: contents;
+	}
+	/* Sivupalkin osat voidaan järjestää erikseen */
+	#SideBarRight, #Article {
+		flex: none;
+		width: 100%;
+	}
+
+	#DevTeam {
+		order: -2;
+	}
+
+	#SideBarRight {
+		order: -1;
+	}
+}
